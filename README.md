@@ -77,8 +77,7 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=karljan456&show_icons=true&hide_border=true&theme=default" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karljan456&layout=compact&hide_border=true&theme=default" alt="Top languages" />
+  <img src="https://streak-stats.demolab.com?user=karljan456&hide_border=true" alt="GitHub streak" />
 </p>
 
 ---
