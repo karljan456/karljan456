@@ -10,7 +10,7 @@
 
 ### 🧭 About me
 
-- 🎓 **BBA in Computer Applications (ICT)**, Häme University of Applied Sciences, Finland. Bachelor's thesis: *Machine Learning Application for Wine Type and Quality Prediction*
+- 🎓 **BBA in Computer Applications (ICT)**, Häme University of Applied Sciences, Finland. Bachelor's thesis: [*Machine Learning Application for Wine Type and Quality Prediction*](https://www.theseus.fi/items/5d6782dc-bf73-47b5-b8f9-8323c9974a9b)
 - 🤖 Completed the **Data Intelligence Launchpad: AI & Machine Learning** (270 h) at Metropolia University of Applied Sciences
 - 🏗️ At **Port of Tallinn** I built an end-to-end data pipeline, a structured database, a REST API and a Next.js dashboard, including work with international sanctions data
 - 📊 At **LightningChart Solutions** I analysed datasets and built dashboards with professional data visualisation tools to monitor software performance, surface usability issues before production, and track key quality metrics together with developers
@@ -25,7 +25,6 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-
 
 **Web &amp; backend**<br/>
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -54,6 +53,7 @@
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.com/claude-code)
+
 ---
 
 ### 🚀 Featured projects
@@ -61,7 +61,7 @@
 | Project | What it is | Built with |
 |---|---|---|
 | 🐙 **Escape the Kraken: Solar Run** | A 3D space survival runner for Android. Fly from the Sun through a real-scale solar system, learn real space facts from Steve the alien guide, and escape the Kraken past Pluto. Includes procedural audio, custom shaders, object pooling for a steady 60 fps, and automated test hooks run on emulators and real devices. *In development.* | Unity · C# · Blender (Python) |
-| 🍷 **Wine type &amp; quality prediction** | My bachelor's thesis: a machine learning application that predicts wine type and quality from physicochemical data. | Python · scikit-learn · pandas |
+| 🍷 **[Wine type &amp; quality prediction](https://www.theseus.fi/items/5d6782dc-bf73-47b5-b8f9-8323c9974a9b)** | My bachelor's thesis, published on Theseus: a machine learning application that predicts wine type and quality from physicochemical data. | Python · scikit-learn · pandas |
 | 🌐 **[Full Stack Open](https://github.com/karljan456/fullstackopen)** | My solutions to the University of Helsinki's Full Stack Open course. | React · Node.js · JavaScript |
 
 ---
@@ -74,18 +74,10 @@
 
 ---
 
-### 📊 GitHub stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=karljan456&hide_border=true" alt="GitHub streak" />
-</p>
-
----
-
 ### 📫 Get in touch
 
 <!-- Add your LinkedIn and email below when you're ready to make them public -->
 <p>
-  <a href="www.linkedin.com/in/edvin-j-78a657334"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:kosmaeng.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
