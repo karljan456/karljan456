@@ -15,6 +15,7 @@
 - 🏗️ At **Port of Tallinn** I built an end-to-end data pipeline, a structured database, a REST API and a Next.js dashboard, including work with international sanctions data
 - 📊 At **LightningChart Solutions** I analysed datasets and built dashboards with professional data visualisation tools to monitor software performance, surface usability issues before production, and track key quality metrics together with developers
 - 🎮 In my free time I'm building **Escape the Kraken: Solar Run**, a 3D space game for Android
+
 ---
 
 ### 🛠️ Tech stack
@@ -30,7 +31,7 @@
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-005571?style=for-the-badge)
 
 **Data &amp; ML**<br/>
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
@@ -60,7 +61,7 @@
 
 | Project | What it is | Built with |
 |---|---|---|
-| 🐙 **Escape the Kraken: Solar Run** | A 3D space survival runner for Android. Fly from the Sun through a real-scale solar system, learn real space facts from Steve the alien guide, and escape the Kraken past Pluto. Includes procedural audio, custom shaders, object pooling for a steady 60 fps, and automated test hooks run on emulators and real devices. *In development.* | Unity · C# · Blender (Python) |
+| 🐙 **Escape the Kraken: Solar Run** | A 3D space survival runner for Android. Fly from the Sun through a real-scale solar system, learn real space facts from Steve the alien guide, and escape the Kraken past Pluto. Includes procedural audio, custom shaders and object pooling for a steady 60 fps. Automated test hooks run on 5 Android emulators and a real phone; the code went through a Clean Code refactor and a pre-release security review. *In development.* [YouTube](https://www.youtube.com/@KosMaeng) · [TikTok](https://www.tiktok.com/@kosmaeng) | Unity · C# · Blender (Python) |
 | 🍷 **[Wine type &amp; quality prediction](https://www.theseus.fi/items/5d6782dc-bf73-47b5-b8f9-8323c9974a9b)** | My bachelor's thesis, published on Theseus: a machine learning application that predicts wine type and quality from physicochemical data. | Python · scikit-learn · pandas |
 | 🌐 **[Full Stack Open](https://github.com/karljan456/fullstackopen)** | My solutions to the University of Helsinki's Full Stack Open course. | React · Node.js · JavaScript |
 
@@ -68,15 +69,14 @@
 
 ### 🌱 Currently
 
+- 🎮 Preparing an early-access release of **Escape the Kraken** on itch.io, with Google Play to follow
 - 📚 Working through **Full Stack Open**
-- 🎮 Finishing the Kraken boss fight and victory screen in **Escape the Kraken**
 - 🧪 Learning **test automation** with Python, pytest and Playwright
 
 ---
 
 ### 📫 Get in touch
 
-<!-- Add your LinkedIn and email below when you're ready to make them public -->
 <p>
   <a href="https://www.linkedin.com/in/edvin-jansson-78a657334/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:kosmaeng.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
