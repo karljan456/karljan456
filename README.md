@@ -14,7 +14,7 @@
 - 🤖 Completed the **Data Intelligence Launchpad: AI & Machine Learning** (270 h) at Metropolia University of Applied Sciences
 - 🏗️ At **Port of Tallinn** I built an end-to-end data pipeline, a structured database, a REST API and a Next.js dashboard, including work with international sanctions data
 - 📊 At **LightningChart Solutions** I analysed datasets and built dashboards with professional data visualisation tools to monitor software performance, surface usability issues before production, and track key quality metrics together with developers
-- 🎮 In my free time I'm building **Escape the Kraken: Solar Run**, a 3D space game for Android
+- 🎮 In my free time I'm building **Escape the Kraken: Solar Run**, a 3D space game for Android. The early-access version is [playable in your browser on itch.io](https://kosmaeng.itch.io/escape-the-kraken-solar-run)
 
 ---
 
@@ -51,6 +51,7 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
+[![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://kosmaeng.itch.io/escape-the-kraken-solar-run)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.com/claude-code)
@@ -61,7 +62,7 @@
 
 | Project | What it is | Built with |
 |---|---|---|
-| 🐙 **Escape the Kraken: Solar Run** | A 3D space survival runner for Android. Fly from the Sun through a real-scale solar system, learn real space facts from Steve the alien guide, and escape the Kraken past Pluto. Includes procedural audio, custom shaders and object pooling for a steady 60 fps. Automated test hooks run on 5 Android emulators and a real phone; the code went through a Clean Code refactor and a pre-release security review. *In development.* [YouTube](https://www.youtube.com/@KosMaeng) · [TikTok](https://www.tiktok.com/@kosmaeng) | Unity · C# · Blender (Python) |
+| 🐙 **[Escape the Kraken: Solar Run](https://kosmaeng.itch.io/escape-the-kraken-solar-run)** | A 3D space survival runner for Android. Fly from the Sun through a real-scale solar system, learn real space facts from Steve the alien guide, and escape the Kraken past Pluto. Includes procedural audio, custom shaders and object pooling for a steady 60 fps. Automated test hooks run on 5 Android emulators and a real phone; the code went through a Clean Code refactor and a pre-release security review. *Early access: [play it free in your browser](https://kosmaeng.itch.io/escape-the-kraken-solar-run) or on Windows; Google Play to follow.* [itch.io](https://kosmaeng.itch.io/escape-the-kraken-solar-run) · [YouTube](https://www.youtube.com/@KosMaeng) · [TikTok](https://www.tiktok.com/@kosmaeng) | Unity · C# · Blender (Python) |
 | 🍷 **[Wine type &amp; quality prediction](https://www.theseus.fi/items/5d6782dc-bf73-47b5-b8f9-8323c9974a9b)** | My bachelor's thesis, published on Theseus: a machine learning application that predicts wine type and quality from physicochemical data. | Python · scikit-learn · pandas |
 | 🌐 **[Full Stack Open](https://github.com/karljan456/fullstackopen)** | My solutions to the University of Helsinki's Full Stack Open course. | React · Node.js · JavaScript |
 
@@ -69,7 +70,7 @@
 
 ### 🌱 Currently
 
-- 🎮 Preparing an early-access release of **Escape the Kraken** on itch.io, with Google Play to follow
+- 🎮 **Escape the Kraken** is in early access on [itch.io](https://kosmaeng.itch.io/escape-the-kraken-solar-run): shorter "legs" runs next, then Google Play
 - 📚 Working through **Full Stack Open**
 - 🧪 Learning **test automation** with Python, pytest and Playwright
 
